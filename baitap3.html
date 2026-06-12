@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form đăng ký tham gia câu lạc bộ</title>
+</head>
+<body>
+    <div>
+        <p>Chào mừng bạn đến với <strong>Cổng đăng ký thành viên</strong> các câu lạc bộ của trường. <em>Hãy điền đầy đủ thông tin dưới đây, chúng tôi sẽ liên hệ với bạn trong thời gian sớm nhất</em>. <span style="color: blue;">Thank you !</span></p>
+    </div>
+    <form id="club-form">        
+        <div>
+            <h3>Thông tin cá nhân</h3>
+        </div>
+        <div>
+            <label>Họ và tên: </label>
+            <input type="text" name="fullname">
+        </div>
+        <div>
+            <label>Email: </label>
+            <input type="email" name="email">
+        </div>
+        <div>
+            <label>Số điện thoại: </label>
+            <input type="tel" name="phone">
+        </div>
+        <div>
+            <label>Giới tính:</label>
+            <label> <input type="radio" name="gender" value="male" /> Nam </label>
+            <label> <input type="radio" name="gender" value="female" /> Nữ </label>
+        </div>
+        <div>
+            <label for="club">Chọn câu lạc bộ: </label>
+            <select name="club" id="club">
+                <option value="Lập trình">CLB Lập trình</option>
+                <option value="Tiếng Anh">CLB Tiếng Anh</option>
+                <option value="Truyền Thông">CLB Truyền thông</option>
+                <option value="Âm nhạc">CLB Âm nhạc</option>
+            </select>
+        </div>
+        <div>
+            <label>Sở thích:</label>
+            <label>
+                <input type="checkbox" name="hobby" value="Đọc sách"/> Đọc sách
+            </label>
+            <label>
+                <input type="checkbox" name="hobby" value="Chơi thể thao"/> Chơi thể thao
+            </label>
+            <label>
+                <input type="checkbox" name="hobby" value="Du lịch"/> Du lịch
+            </label>
+            <label>
+                <input type="checkbox" name="hobby" value="Công nghệ"/> Công nghệ
+            </label>
+        </div>
+        <div>
+            <label>Giới thiệu bản thân:</label>
+            <div>
+                <textarea name="introduction" rows="5" cols="30"></textarea>
+            </div>
+        </div>
+        <div>
+            <label>
+                <input type="checkbox" name="agreement" value="agreement"> Tôi cam kết các thông tin trên là chính xác
+            </label>
+        </div>
+        <div>
+            <button>Gửi đăng ký</button>
+            <button>Làm lại</button>
+        </div>
+    </form>
+</body>
+</html>
